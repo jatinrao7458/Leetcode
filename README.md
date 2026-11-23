@@ -6,9 +6,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/jatinrao7458/Leetcode/tree/master/0283-move-zeroes) |
 | [1672-richest-customer-wealth](https://github.com/jatinrao7458/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Matrix
 |  |
 | ------- |
 | [1672-richest-customer-wealth](https://github.com/jatinrao7458/Leetcode/tree/master/1672-richest-customer-wealth) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/jatinrao7458/Leetcode/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
