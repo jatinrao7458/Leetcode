@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/jatinrao7458/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0217-contains-duplicate](https://github.com/jatinrao7458/Leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/jatinrao7458/Leetcode/tree/master/0283-move-zeroes) |
 | [1672-richest-customer-wealth](https://github.com/jatinrao7458/Leetcode/tree/master/1672-richest-customer-wealth) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/jatinrao7458/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/jatinrao7458/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/jatinrao7458/Leetcode/tree/master/0344-reverse-string) |
 ## Hash Table
@@ -45,4 +47,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/jatinrao7458/Leetcode/tree/master/0070-climbing-stairs) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/jatinrao7458/Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
