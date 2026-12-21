@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/jatinrao7458/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0217-contains-duplicate](https://github.com/jatinrao7458/Leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/jatinrao7458/Leetcode/tree/master/0283-move-zeroes) |
+| [0704-binary-search](https://github.com/jatinrao7458/Leetcode/tree/master/0704-binary-search) |
 | [1672-richest-customer-wealth](https://github.com/jatinrao7458/Leetcode/tree/master/1672-richest-customer-wealth) |
 ## Matrix
 |  |
@@ -51,4 +52,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/jatinrao7458/Leetcode/tree/master/0014-longest-common-prefix) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/jatinrao7458/Leetcode/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
