@@ -1,13 +1,18 @@
+
 class Solution:
     def climbStairs(self, n: int) -> int:
-        store = {}
-        def solve(step):
-            if step ==1:
-                return 1
-            if step == 2:
-                return 2
-            if step in store:
-                return store[step]
-            store[step]= solve(step-1)+solve(step-2)
-            return store[step]
-        return solve(n)
+
+        if n <= 2:
+            return n
+
+        first = 1
+        second = 2
+
+        for i in range(3, n + 1):
+
+            current = first + second
+
+            first = second
+            second = current
+
+        return second
